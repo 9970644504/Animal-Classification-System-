@@ -59,7 +59,7 @@ Steps to run:
 
 1. Clone or download the project
 2. Open terminal in project folder
-3. Download the dataset from Drive : https://drive.google.com/drive/folders/1JeFk5F05Y63AhBWO-DZcBFqBQtVQigLn
+3. Download the dataset from Drive and paste it into your poject folder : https://drive.google.com/drive/folders/1JeFk5F05Y63AhBWO-DZcBFqBQtVQigLn
 
 Install dependencies:
 
